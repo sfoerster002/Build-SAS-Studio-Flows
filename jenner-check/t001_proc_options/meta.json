@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_proc_options",
+  "source_file": "Programs/Sample.sas",
+  "source_blob_sha": "44012e3e3b0cc90444355131d4e3ec3aaa28a2c5",
+  "source_commit": "d16f86a65ab724555eb04c95f62667fe80d3997f",
+  "notes": "Sample.sas is a one-line PROC OPTIONS program (proc options; run;) that lists the SAS system options and their values. Shipped byte-identical; no data files needed. autoexec only adds options obs=100 to cap the captured run."
+}
